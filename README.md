@@ -1,4 +1,4 @@
-# Hi, I'm Kimaita Bundi 👋 | Data analyst
+# Hi, I'm Kimaita Bundi 👋 | Data analyst |Meteorologist
 
 I translate complex climate, spatial, and structured datasets into actionable business intelligence and predictive machine learning models. 
 
